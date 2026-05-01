@@ -1,0 +1,7 @@
+<h1>Kitablar</h1>
+<a href="{% url 'book-create' %}">+ Yeni Kitab</a>
+<ul>
+    {% for book in books %}
+        <li><a href="{% url 'book-detail' book.id %}">{{ book.title }}</a></li>
+    {% endfor %}
+</ul>

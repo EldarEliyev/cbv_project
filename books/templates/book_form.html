@@ -1,0 +1,6 @@
+<h1>Yeni Kitab Əlavə Et</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Yadda saxla</button>
+</form>
